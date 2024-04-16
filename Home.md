@@ -1,1 +1,1 @@
-Welcome to the FoxBank wiki!
+# Добро пожаловать на Wiki-Страницу FoxBank!
